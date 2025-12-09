@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/zhaoyun/Desktop/研一课设/算法实验/test"
+relocations:     []
+...
